@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #1B2A4A;
+  --color-brand-coral: #E8613A;
+  --color-brand-coral-dark: #C94C2B;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Nunito", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
